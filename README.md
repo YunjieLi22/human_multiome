@@ -1,13 +1,17 @@
-# A Human Fetal Cochlear Cell Atlas Reveals a Regulatory Blueprint for Spatial Patterning
+# A Spatial Multi-Omic Atlas of the Human Fetal Cochlea Reveals the Regulatory Logic for Spatial Patterning
+
+In order to discover the principles governing mammalian cochlear development, we constructed a spatio-cellular atlas of the developing human fetal cochlea (10-17 post-conceptual weeks), integrating spatial transcriptomics, single-nucleus/cell RNA-seq, and chromatin accessibility profiling (167,450 nuclei; 159,272 cells). The atlas reveals region-specific cell organization shaped by distinct gene regulatory networks and cis-regulatory elements. We identify spatially restricted regulators and human-specific transcription factors orchestrating sensory epithelial patterning and hair cell differentiation. Furthermore, distinct mesenchymal populations establish specialized niches that mediate niche-specific ligand-receptor interactions. Integration with spatial maps of congenital hearing loss reveals cell type-specific regulatory elements underlying topographic disease susceptibility. Together, these findings define regulatory principles of human cochlear development.
+
 
 ## Preamable
-- This directory contains illustration of the overall workflow of creating human fetal cochlear cell atlas
-- Related codes illustrate the workflow of processing single-cell multiome, scRNA-seq and stereo-seq data
-- Samples of the sequencing data were all from human cochleae out of PCW11, PCW14 and PCW16.
+- This directory contains illustration of the overall workflow of creating human fetal cochlear cell atlas and figures generation
+- Samples of the sequencing data were all from human cochleae out of PCW10-11, PCW14 and PCW16-17.
 - All the scripts were runned on Linux and R.4.5.1, unless specially mentioned.
-- The original data can be assessed on the ArrayExpress (sn-Multiome：E-MTAB-16331; scRNA-seq: E-MTAB-16336; ).
-- Code contributors: Jiacheng Fan, Yunjie Li and Yu Dong.
+- Code contributors: Yunjie Li, Haiyang Wang and Yu Dong.
 
+## Data resource
+| Data | Resource |
+| **Raw sequencing data** | NGDC National Genomics Data Center — [] |
 
 
 ## Analysis Workflow and Script Descriptions
