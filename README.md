@@ -13,7 +13,7 @@ In order to discover the principles governing mammalian cochlear development, we
 
 | Data | Resource |
 | :--- | :--- |
-| **Raw sequencing data** | NGDC GSA-Human — [Access data](链接) |
+| **Raw sequencing data** | NGDC GSA-Human — [HRA](链接) |
 | **Processed data** | NGDC OMIX — [Access data](链接) |
 | **Interactive atlas** | HIEMOA Web Portal — [Visit portal](链接) |
 
