@@ -11,6 +11,7 @@ In order to discover the principles governing mammalian cochlear development, we
 
 ## Data resource
 | Data | Resource |
+| :--- | :--- | :--- |
 | **Raw sequencing data** | NGDC National Genomics Data Center — [] |
 
 
