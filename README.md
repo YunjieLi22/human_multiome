@@ -9,10 +9,13 @@ In order to discover the principles governing mammalian cochlear development, we
 - All the scripts were runned on Linux and R.4.5.1, unless specially mentioned.
 - Code contributors: Yunjie Li, Haiyang Wang and Yu Dong.
 
-## Data resource
+## Data resources
+
 | Data | Resource |
-| :--- | :--- | :--- |
-| **Raw sequencing data** | NGDC National Genomics Data Center — [] |
+| :--- | :--- |
+| **Raw sequencing data** | NGDC GSA-Human — [Access data](链接) |
+| **Processed data** | NGDC OMIX — [Access data](链接) |
+| **Interactive atlas** | HIEMOA Web Portal — [Visit portal](链接) |
 
 
 ## Analysis Workflow and Script Descriptions
