@@ -14,6 +14,7 @@ library(HDF5Array)
 library(ChIPseeker)
 library(TxDb.Hsapiens.UCSC.hg38.knownGene)
 
+##peak annotation
 peaks_gr <- getPeakSet(projHeme5)
 peak_anno <- annotatePeak(
   peaks_gr,
