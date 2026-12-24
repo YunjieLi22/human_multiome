@@ -1,43 +1,27 @@
-# A Spatial Multi-Omic Atlas of the Human Fetal Cochlea Reveals the Regulatory Logic for Spatial Patterning
+# Cross-platform integration and concordance
 
-In order to discover the principles governing mammalian cochlear development, we constructed a spatio-cellular atlas of the developing human fetal cochlea (10-17 post-conceptual weeks), integrating spatial transcriptomics, single-nucleus/cell RNA-seq, and chromatin accessibility profiling (167,450 nuclei; 159,272 cells). The atlas reveals region-specific cell organization shaped by distinct gene regulatory networks and cis-regulatory elements. We identify spatially restricted regulators and human-specific transcription factors orchestrating sensory epithelial patterning and hair cell differentiation. Furthermore, distinct mesenchymal populations establish specialized niches that mediate niche-specific ligand-receptor interactions. Integration with spatial maps of congenital hearing loss reveals cell type-specific regulatory elements underlying topographic disease susceptibility. Together, these findings define regulatory principles of human cochlear development.
+[Figure index](../README.md) · [Analysis script](figures_g_h_complete.R)
 
+## Inputs
 
-## Preamable
-- This directory contains illustration of the overall workflow of creating human fetal cochlear cell atlas and figures generation
-- Samples of the sequencing data were all from human cochleae out of PCW10-11, PCW14 and PCW16-17.
-- All the scripts were runned on Linux and R.4.5.1, unless specially mentioned.
-- Code contributors: Yunjie Li, Haiyang Wang and Yu Dong.
+The script finds the data relative to its own location. Place the following files under a directory named `cochlea_combine` beside the repository root.
 
-## Data resources
+| File relative to that directory | Role |
+| --- | --- |
+| `Edata/multi/all_combine_new.rds` | Multiome RNA profiles |
+| `Edata/scRNA/scRNA_combine_filter.rds` | Single-cell RNA profiles |
 
-| Data | Resource |
-| :--- | :--- |
-| **Raw sequencing data** | NGDC GSA-Human — [HRA](链接) |
-| **Processed data** | NGDC OMIX — [Access data](链接) |
-| **Interactive atlas** | HIEMOA Web Portal — [Visit portal](链接) |
+Both Seurat objects need an RNA assay and `maintype_final` metadata. The workflow starts with annotated objects. Upstream read processing and cell annotation are external.
 
+## Run
 
-## Citation
+Use R with Seurat v5, harmony, ggplot2, patchwork, corrplot and RColorBrewer. From this directory run `Rscript figures_g_h_complete.R`. The script writes both PDFs beside itself. Use a writable copy to preserve previous figures.
 
-If you refer code or data from this repository, please cite:
+## Panel guide
 
+| Panel | Analysis | Output |
+| --- | --- | --- |
+| S1G | Select 2,000 variable features and integrate with Harmony. Use dimensions 1-30 for the embedding. | `harmony_umap_raster.pdf` |
+| S1H | Integrate RNA profiles using anchors and dimensions 1-30. Aggregate scaled expression by platform and cell type, standardize each gene across groups and compute Spearman correlations. | `cor_inter.pdf` |
 
-## Usage Notes
-- Dependencies: Ensure all required R packages (e.g., Seurat, Signac, Monocle3) and Python libraries (e.g., scanpy, pySCENIC+) are installed before execution.
-- Input Data: The pipeline is designed to start from processed count matrices (for scRNA-seq) and fragment files (for ATAC-seq). Raw FASTQ files require separate alignment and counting steps not included here.
-- Customization: Parameters for filtering, integration, and analysis thresholds may need adjustment for different datasets. Key parameters are defined within the scripts.
-
-## Contact
-
-For any questions related to the study or data access, please contact the corresponding authors:
- - Mingyu Xia — [xiamy17@fudan.edu.cn](mailto:xiamy17@fudan.edu.cn)
- - Yunjie Li — [23111260030@m.fudan.edu.cn](mailto:23111260030@m.fudan.edu.cn)
- - Haiyang Wang — [haiyang_wang@fudan.edu.cn](mailto:haiyang_wang@fudan.edu.cn)
- - Yu Dong — [dy1520177@163.com](mailto:dy1520177@163.com)
-
-
-
-
-
-
+The correlation panel describes agreement after integration. Group sizes can affect aggregated profiles. The two panels use separate integration steps.
