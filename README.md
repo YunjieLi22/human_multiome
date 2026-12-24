@@ -18,30 +18,26 @@ In order to discover the principles governing mammalian cochlear development, we
 | **Interactive atlas** | HIEMOA Web Portal — [Visit portal](链接) |
 
 
-## Analysis Workflow and Script Descriptions
-- This repository contains the key computational pipeline for building a human fetal cochlear cell atlas from multi-modal single-cell sequencing data. Each following script performs a specific analytical step.
+## Citation
 
-| Script Name | Language | Description |
-| :--- | :--- | :--- |
-| **`01_scRNA_preprocess.R`** | R | Performs initial quality control, filtering, normalization, and feature selection on the raw single-cell RNA-seq data. |
-| **`02_Integration.R`** | R | Integration of scRNA-seq and snRNA-seq datasets to correct for technical variance and enable joint analysis. |
-| **`03_peak_gene_link_identification.R`** | R | Processes single-cell multiome (ATAC + RNA) data to identify statistically significant links between chromatin accessibility peaks and potential target genes. |
-| **`04_peak_annotation_and_motif_enrichment.R`** | R | Annotates identified ATAC-seq peaks to genomic features (promoters, enhancers, etc.) and performs motif enrichment analysis to predict binding transcription factors. |
-| **`05_DEG and GO analysis.R`** | R | Identifies differentially expressed genes (DEGs) between cell types or conditions and performs Gene Ontology (GO) enrichment analysis to interpret biological functions. |
-| **`06_SCENiCplus.py`** | Python | Runs the SCENIC+ pipeline, which extends SCENIC to multiome data to infer enhancer-driven gene regulatory networks (GRNs) and cis-regulatory interactions. |
-| **`07_gene_regulatory_network.py`** | Python | Constructs and analyzes cell-type-specific gene regulatory networks based on transcription factor activity and target gene expression as a downstream analysis of SCENIC+. |
-| **`08_perturbation_analysis.py`** | Python | Simulates in silico perturbations (e.g., TF knockout) on the regulatory networks to predict key regulators and network stability. |
-| **`09_trajectory_inference.R`** | R | Performs pseudotime analysis and trajectory inference to model cellular differentiation or developmental processes within the cochlea. |
-| **`10_cell_cell_communication.R`** | R | Infers intercellular communication networks by analyzing ligand-receptor interactions between different cell types within each functional niche. |
-| **`11_PROGENy.R`** | R | Applies the PROGENy method to infer activity of downstream signaling pathways from gene expression data in a cell-type-specific manner. |
-| **`12_human_mouse_integration.R`** | R | Integrates and compares the human fetal cochlear atlas with relevant mouse datasets to assess conservation and identify species-specific features. |
-| **`13_celltype_disease_enrichment.py`** | Python | Maps cell-type-specific gene signatures to known human disease (e.g., hearing loss) associations using enrichment analysis. |
-| **`14_Stereo-seq_disease_enrichment.py`** | Python | Performs spatial enrichment analysis on Stereo-seq data to correlate disease-associated genes or signatures with specific anatomical regions of the cochlea. |
-| **`15_SCENIC_TF_regulatory_disease_enrichment.R`** | R | Integrates SCENIC-inferred transcription factor regulons with disease gene sets to identify TFs potentially linked to cochlear pathologies. |
+If you refer code or data from this repository, please cite:
+
 
 ## Usage Notes
 - Dependencies: Ensure all required R packages (e.g., Seurat, Signac, Monocle3) and Python libraries (e.g., scanpy, pySCENIC+) are installed before execution.
 - Input Data: The pipeline is designed to start from processed count matrices (for scRNA-seq) and fragment files (for ATAC-seq). Raw FASTQ files require separate alignment and counting steps not included here.
 - Customization: Parameters for filtering, integration, and analysis thresholds may need adjustment for different datasets. Key parameters are defined within the scripts.
+
+## Contact
+
+For any questions related to the study or data access, please contact the corresponding authors:
+ - Mingyu Xia — [xiamy17@fudan.edu.cn](mailto:xiamy17@fudan.edu.cn)
+ - Yunjie Li — [23111260030@m.fudan.edu.cn](mailto:23111260030@m.fudan.edu.cn)
+ - Haiyang Wang — [haiyang_wang@fudan.edu.cn](mailto:haiyang_wang@fudan.edu.cn)
+ - Yu Dong — [dy1520177@163.com](mailto:dy1520177@163.com)
+
+
+
+
 
 
