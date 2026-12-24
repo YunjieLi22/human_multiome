@@ -279,35 +279,3 @@ pairs$kmeans<-as.character(list)
 write.csv(pairs,file = "EPI_P2G_k.csv")
 
 
-
-#Cicero
-library(cicero)
-library(monocle3)
-library(Signac)
-library(Seurat)
-library(SeuratWrappers)
-library(ggplot2)
-library(patchwork)
-library(GenomicRanges)
-library(BSgenome.Hsapiens.UCSC.hg38)
-
-m.cds <- as.cell_data_set(x = snRNA)
-cicero_cds <- make_cicero_cds(m.cds, reduced_coordinates = reducedDims(m.cds)$UMAP)
-
-genome <- seqlengths(BSgenome.Hsapiens.UCSC.hg38)
-genome_df <- data.frame(
-  V1 = names(genome),
-  V2 = as.numeric(genome),
-  stringsAsFactors = FALSE)
-sample_genome <- genome_df[1:24,]
-
-conns <- run_cicero(cicero_cds, sample_genome) 
-head(conns)
-
-ccans <- generate_ccans(conns)
-links <- ConnectionsToLinks(conns = conns, ccans = ccans)
-
-Links(snRNA) <- links
-
-CoveragePlot(snRNA, region = "chrX-133980149-133990649")#example
-
