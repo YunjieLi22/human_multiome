@@ -1,7 +1,0 @@
-# package
-cell2location==0.1.4
-scvi-tools
-scanpy
-numpy
-scipy
-matplotlib
