@@ -14,7 +14,7 @@ In order to discover the principles governing mammalian cochlear development, we
 | Data | Resource |
 | :--- | :--- |
 | **Raw sequencing data** | NGDC GSA-Human — [HRA](链接) |
-| **Processed data** | NGDC OMIX — [Access data](链接) |
+| **Processed data** | NGDC OMIX — [OMIX025628](https://ngdc.cncb.ac.cn/omix/release/OMIX025628), [OMIX025656](https://ngdc.cncb.ac.cn/omix/release/OMIX025656), [OMIX025657](https://ngdc.cncb.ac.cn/omix/release/OMIX025657), [OMIX025660](https://ngdc.cncb.ac.cn/omix/release/OMIX025660), [OMIX025661](https://ngdc.cncb.ac.cn/omix/release/OMIX025661), [OMIX025625](https://ngdc.cncb.ac.cn/omix/release/OMIX025625) |
 | **Interactive atlas** | HIEMOA Web Portal — [Visit portal](链接) |
 
 
