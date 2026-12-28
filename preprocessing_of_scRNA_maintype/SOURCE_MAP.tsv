@@ -1,0 +1,10 @@
+File	Original script	Original lines	Scope and changes
+config/samples.tsv	02_preprocessing_of_scRNA.R	15-57,104-166,231-284	Extract the 12 project IDs, H5 filenames and strict QC bounds.
+analysis/01_preprocess.R	02_preprocessing_of_scRNA.R	15-68,104-191,231-290	Share sample loading, filtering, normalization and variable feature selection across age groups.
+analysis/02_integrate.R	02_preprocessing_of_scRNA.R	70-82,193-201,292-301,386-404	Share integration, PCA and clustering. Omit diagnostic elbow plots.
+analysis/03_transfer_labels.R	02_preprocessing_of_scRNA.R	84-101,204-228,304-332	Use each age's original labels and dimensions. Pass the reference object explicitly.
+analysis/04_merge.R	02_preprocessing_of_scRNA.R	334-420	Use mapped objects directly, select RNA for normalization, specify reduction.use and use one pooled object name. The README saves the intermediate and pooled objects.
+figures/common.R	Figure1 - 副本.R	18-19	Share the palette and type order. Add abbreviations, label checks and a PDF helper.
+figures/1C/plot_umap.R	Figure1 - 副本.R	23	Use the pooled scRNA UMAP. Set identities from metadata and add a dynamic cell count.
+figures/S1B/plot_markers.R	Figure1 - 副本.R	36-114	Retain the DotPlot matrices, reversed rows, gradient, radius and annotation. Remove the extra comma at line 109 and align annotation to matrix columns. Panel B is filed under S1 by context.
+figures/S1D/plot_proportions.R	Figure1 - 副本.R	132-135,148-158	Adapt the multiome age table to scRNA sample IDs and transferred labels. Keep the proportional bars and return the counts and fractions.
