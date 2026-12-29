@@ -25,7 +25,7 @@ If you refer code or data from this repository, please cite:
 
 ## Usage Notes
 - Dependencies: Ensure all required R packages (e.g., Seurat, Signac) and Python libraries (e.g., scanpy, pySCENIC+) are installed before execution.
-- Input Data: The pipeline is designed to start from processed count matrices (for scRNA-seq) and fragment files (for ATAC-seq). Raw FASTQ files require separate alignment and counting steps not included here.
+- Input Data: The pipeline is designed to start from processed count matrices (for scRNA-seq and snRNA-seq) and fragment files (for snATAC-seq). Raw FASTQ files require separate alignment and counting steps not included here.
 - Customization: Parameters for filtering, integration, and analysis thresholds may need adjustment for different datasets. Key parameters are defined within the scripts.
 
 ## Contact
