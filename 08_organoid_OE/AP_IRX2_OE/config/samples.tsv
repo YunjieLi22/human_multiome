@@ -1,0 +1,5 @@
+sample	condition	folder	max_features
+Control	Control	Con2	7500
+IRX2	IRX2	IRX2	7500
+AP	ATOH1/POU4F3	AP	7500
+AP_IRX	ATOH1/POU4F3/IRX2	AP_IRX	7500
