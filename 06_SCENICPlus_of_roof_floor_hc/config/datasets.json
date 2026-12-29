@@ -1,0 +1,113 @@
+{
+  "all": {
+    "prefix": "reh",
+    "group": "subtype",
+    "topics": [
+      10,
+      20,
+      30,
+      40,
+      50
+    ],
+    "selected": 30,
+    "order": [
+      "RMC1",
+      "RMC2",
+      "RPC",
+      "Mitotic RPC",
+      "MPC",
+      "MC",
+      "FPC",
+      "Mitotic FPC",
+      "ISC/IDC",
+      "KOC",
+      "MSDC",
+      "SDC",
+      "HC",
+      "OSC/HeC",
+      "RC"
+    ]
+  },
+  "10_11": {
+    "prefix": "reh10_11",
+    "group": "subtype_merge",
+    "topics": [
+      20,
+      30,
+      40
+    ],
+    "selected": 30,
+    "order": [
+      "RMC1",
+      "RMC2",
+      "RPC",
+      "Mitotic RPC",
+      "MPC",
+      "FPC",
+      "Mitotic FPC",
+      "ISC/IDC",
+      "KOC",
+      "MSDC",
+      "SDC",
+      "OSC/HeC",
+      "RC"
+    ]
+  },
+  "14": {
+    "prefix": "reh14",
+    "group": "subtype_merge",
+    "topics": [
+      10,
+      20,
+      30,
+      40
+    ],
+    "selected": 30,
+    "order": [
+      "RMC1",
+      "RMC2",
+      "RPC",
+      "Mitotic RPC",
+      "MPC",
+      "MC",
+      "FPC",
+      "Mitotic FPC",
+      "ISC/IDC",
+      "KOC",
+      "MSDC",
+      "SDC",
+      "HC",
+      "OSC/HeC",
+      "RC"
+    ]
+  },
+  "16_17": {
+    "prefix": "reh16_17",
+    "group": "subtype_merge",
+    "topics": [
+      10,
+      20,
+      30,
+      40,
+      50
+    ],
+    "selected": 40,
+    "order": [
+      "RMC1",
+      "RMC2",
+      "RPC",
+      "Mitotic RPC",
+      "MPC",
+      "MC",
+      "FPC",
+      "Mitotic FPC",
+      "ISC/IDC",
+      "KOC",
+      "MSDC",
+      "SDC",
+      "HC",
+      "OSC/HeC",
+      "RC"
+    ]
+  }
+}
