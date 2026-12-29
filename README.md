@@ -6,7 +6,7 @@ In order to discover the principles governing mammalian cochlear development, we
 ## Preamable
 - This directory contains illustration of the overall workflow of creating human fetal cochlear cell atlas and figures generation
 - Samples of the sequencing data were all from human cochleae out of PCW10-11, PCW14 and PCW16-17.
-- All the scripts were runned on Linux and R.4.5.1, unless specially mentioned.
+- All the scripts were runned on R.4.4.1, R.4.5.1 and Linux, unless specially mentioned.
 - Code contributors: Yunjie Li, Haiyang Wang, Yu Dong and Li Tao.
 
 ## Data resources
