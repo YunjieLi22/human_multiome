@@ -1,0 +1,44 @@
+original_lines	file	function_or_section
+21-127	analysis/extract_niches.R	annotate_cells, match_cells
+Added alignment step	analysis/extract_niches.R	transfer_to_snRNA
+133-162	analysis/cellchat.R	celltype_colors
+167-279, 2510-2526	analysis/extract_niches.R	niches, subsets, extract_niche
+282-409, 791-809	analysis/cellchat.R	run_cellchat, analyze_niche, analyze_lr
+756-790, 812-837	analysis/extract_niches.R	routes, extract_lr
+765-782, 812-976	analysis/cellchat.R	analyze_lr, match_receptors
+978-1355	analysis/cellchat.R	lr_matrices
+1475-1735, 1912-1915	analysis/cellchat.R	cluster_lr, analyze_lr
+2528-2653, 2658-2666, 2677-2766, 2771-2779, 2790	analysis/cellchat.R	analyze_lr on age-specific extract_lr inputs
+419-586	figures/interactive/other_plots.R	Role heatmaps
+587-631	figures/6A-D/plot_scatter.R	01 | Link counts, shared size limits and both scatter plots
+632-634	figures/6A-D/plot_scatter.R	02 | Choose one layout
+635-642	figures/6A-D/plot_scatter.R	03 | 6D | SGN export
+643-650	figures/6A-D/plot_scatter.R	04 | 6A | SV export
+651-658	figures/6A-D/plot_scatter.R	05 | 6C | Floor export
+659-667	figures/6A-D/plot_scatter.R	06 | 6B | RMC export
+668-755	figures/interactive/other_plots.R	Epithelial communication and bubble plots
+1358-1468	figures/S9/plot_S9B.R	01 | Dot plot function
+1469-1474	figures/S9/plot_S9B.R	02 | circlize and original PDF calls
+1739-1900	figures/6E/plot_clusters.R	01 | Cluster dot plot function
+1901-1911	figures/6E/plot_clusters.R	02 | Original k = 12 PDF call
+1919-1992	figures/6E/plot_sankey.R	01 | Select six clusters and plot pathway counts
+1993-2023	figures/6F/plot_chord.R	01 | Pooled group IDs, probability cap and selected pairs
+2024-2029	figures/interactive/other_plots.R	Selected bubble plots by niche
+2030-2061	figures/6F/plot_chord.R	02 | Floor cell-pair order
+2062-2174	figures/interactive/other_plots.R	Floor bubble plot
+2175-2210	figures/6F/plot_chord.R	03 | Senders, receivers and LR pairs
+2211-2280	figures/6F/plot_chord.R	04 | Bubble data and chord links
+2281-2361	figures/6F/plot_chord.R	05 | Chord diagram and legend
+2362-2483	figures/S10/prepare_pairs.R	01 | Inspect and reorder the pooled network
+2484-2485	figures/S10/prepare_pairs.R	02 | Pathway and pair extraction
+2486-2486	figures/interactive/other_plots.R	Alternative LR selection | TENM2_ADGRL3
+2487-2487	figures/S10/plot_S10A.R	01 | Original PTN pair selection
+2488-2491	figures/S10/plot_S10C.R	01 | Original EPHA pair selection
+2492-2497	figures/interactive/other_plots.R	Alternative individual chord | Floor
+2498-2503	figures/S10/plot_S10A.R	02 | Original chord call | source 5 to targets 19-21
+2504-2509	figures/S10/plot_S10C.R	02 | Original chord call | sources 6-7 to target 22
+2655-2657	figures/interactive/other_plots.R	PCW11 | Individual LR plot
+2668-2676	figures/interactive/other_plots.R	PCW11 | Cluster plot
+2768-2770	figures/interactive/other_plots.R	PCW16 | Individual LR plot
+2781-2789	figures/interactive/other_plots.R	PCW16 | Cluster plot
+2793-2840	figures/interactive/other_plots.R	Age-specific bubble plots
